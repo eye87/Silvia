@@ -2,3 +2,5 @@ Tour atmosphere photos — Pexels License: https://www.pexels.com/license/
 Atlantic Ambience: https://www.pexels.com/es-es/foto/encantadora-vista-a-la-calle-en-puerto-de-la-cruz-36015799/
 CBC AUDIOVISUALS: https://www.pexels.com/photo/facade-of-a-house-with-a-balcony-18053699/
 Displayed with responsive cropping.
+
+Podcast scene: AI-generated from the existing Silvia portrait, 2026-12-05. Imagined recording scene. assets/silvia-podcast-generated.png
