@@ -1064,6 +1064,16 @@ h1,h2,h3,h4,h5,h6{letter-spacing:0}
  .hero .actions{width:100%;max-width:none}
  .hero .actions>.btn{width:100%;flex:none;margin:0;padding-inline:24px}
 }
+
+@media(max-width:750px){
+ .hero .actions>.btn{--arrow-space:0px;max-inline-size:100%;inline-size:100%;margin-inline:0;padding-inline:24px}
+ .hero .actions>.textlink{padding-inline-end:0}
+ .hero .actions>.textlink::after{display:none}
+}
+@media(max-width:900px){
+ header .nav nav#main-nav{padding-top:96px;padding-bottom:max(96px,22dvh)}
+ header .nav nav#main-nav>.nav-contact{font:500 1rem/1.4 system-ui,sans-serif;background:#63234e;color:#fff;border-radius:100px;padding:14px 28px;margin-top:8px;min-height:48px}
+}
 </style>
 </head>
 <body>
